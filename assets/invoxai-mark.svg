@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" role="img" aria-labelledby="title desc">
+  <title id="title">InvoxAI</title>
+  <desc id="desc">A typographic project mark for InvoxAI.</desc>
+  <rect width="720" height="240" rx="32" fill="#11130F"/>
+  <circle cx="628" cy="54" r="24" fill="#FF7145"/>
+  <path d="M56 182h608" stroke="#30342E" stroke-width="2"/>
+  <text x="56" y="132" fill="#FFFFFF" font-family="Manrope, Arial, sans-serif" font-size="72" font-weight="800" letter-spacing="-4">Invox</text>
+  <text x="248" y="132" fill="#CAFF3E" font-family="Manrope, Arial, sans-serif" font-size="72" font-weight="800" letter-spacing="-4">AI</text>
+</svg>

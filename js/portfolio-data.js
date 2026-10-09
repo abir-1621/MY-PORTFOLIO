@@ -65,10 +65,10 @@ window.portfolioData = {
     },
     {
       company: "HiLinkz Ltd",
-      role: "Co-Founder & CEO",
+      role: "Co-Founder & Product Engineer",
       previousRole: "Promoted from Lead Developer",
       location: "Dhaka, Bangladesh",
-      period: "Dec 2019",
+      period: "Dec 2019 – Dec 2025",
       description:
         "Co-founded a technology startup focused on Bangladesh's fuel industry and led the development of RyoGas, a mobile-first platform for automating gas station sales tracking and operational reporting.",
       highlights: [
@@ -101,6 +101,65 @@ window.portfolioData = {
 
   projects: [
     {
+      title: "InvoxAI",
+      subtitle: "Invoice Checks Before SAP",
+      category: "AI Automation",
+      categorySlug: "automation finance operations",
+      description:
+        "An invoice pre-check that spots missing fields, calculation issues, tax questions, sanctions risks, vendor signals, and policy exceptions before an invoice reaches SAP.",
+      problem:
+        "Invoice issues become harder to resolve when they are discovered late in the accounting process or split across several manual checks.",
+      solution:
+        "Review an invoice, optionally compare it with a contract, and bring several operational and compliance checks into one clear pre-check while keeping human payment approval in place.",
+      impact: [
+        "Brings invoice issues forward while they are still easier to correct.",
+        "Combines financial, compliance, vendor, and internal-policy checks in one review.",
+        "Keeps a person responsible for approving every payment."
+      ],
+      technologies: [
+        "Invoice Review",
+        "Compliance Logic",
+        "Policy Checks",
+        "Human in the Loop"
+      ],
+      role: "AI Automation Engineer",
+      organization: "Hasso Plattner Foundation",
+      featured: true,
+      caseStudy: "/work/invoxai.html",
+      link: "https://invoxai.plattner.com/",
+      logo: "assets/invoxai-mark.svg",
+      image: "assets/invoxai-mark.svg"
+    },
+    {
+      title: "IELTS Anywhere",
+      subtitle: "A Clearer Path Through IELTS Preparation",
+      category: "Education Technology",
+      categorySlug: "startup education product",
+      description:
+        "A founder-led IELTS preparation product designed to turn scattered practice into a focused routine, helping learners understand what to work on next and why.",
+      problem:
+        "IELTS learners face an overload of lessons, tips, sample answers, and mock tests, but still struggle to turn that material into a preparation plan they can trust.",
+      solution:
+        "Shape preparation around a simple learning loop: understand the target, practise with intent, receive useful feedback, and use that feedback to choose the next step.",
+      impact: [
+        "Reframes IELTS preparation as a decision problem rather than a content problem.",
+        "Connects practice, feedback, and progress in one coherent learning experience.",
+        "Makes the next useful action clearer for a learner preparing under pressure."
+      ],
+      technologies: [
+        "Product Strategy",
+        "Learning Experience",
+        "Exam Preparation",
+        "Web Product"
+      ],
+      role: "Founder",
+      featured: true,
+      caseStudy: "/work/ielts-anywhere.html",
+      link: "https://www.ieltsanywhere.com/",
+      logo: "assets/ielts-anywhere-mark.svg",
+      image: "assets/ielts-anywhere-mark.svg"
+    },
+    {
       title: "RyoGas",
       subtitle: "Fuel Station Sales Automation Platform",
       category: "Startup Product",
@@ -128,7 +187,7 @@ window.portfolioData = {
         "Realtime Database"
       ],
       role: "Lead Developer / Co-Founder",
-      featured: true,
+      featured: false,
       caseStudy: "/work/ryogas.html",
       link: "https://www.ryogas.com/",
       logo: "assets/ryogas-logo.svg",
@@ -158,7 +217,7 @@ window.portfolioData = {
         "Data Analysis"
       ],
       role: "Product Lead / AI Feature Planner",
-      featured: true,
+      featured: false,
       image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop"
     },
     {
@@ -214,39 +273,6 @@ window.portfolioData = {
       role: "UI/UX Designer / Developer",
       featured: false,
       image: "https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?w=800&h=600&fit=crop"
-    },
-    {
-      title: "F&F - Friends and Fund",
-      subtitle: "Private Savings and Deposit Management Platform",
-      category: "Finance SaaS",
-      categorySlug: "finance saas data",
-      description:
-        "A private savings and deposit management platform built for trusted friend groups, with secure member access, role-based workflows, accurate financial records, and a clean admin/member dashboard experience.",
-      problem:
-        "Friend-based savings groups need a trustworthy way to manage members, shares, monthly deposits, receipts, approvals, reporting, and audit history without relying on scattered spreadsheets or chat messages.",
-      solution:
-        "Built a role-based Next.js platform with Supabase Auth, PostgreSQL, Row Level Security, server-calculated deposit amounts, receipt uploads, admin approval workflows, audit logs, and monthly reporting.",
-      impact: [
-        "Centralized member accounts, shares, monthly deposits, and receipts in one dashboard.",
-        "Improved financial record accuracy through server-calculated deposit amounts and approval workflows.",
-        "Strengthened trust and transparency with role-based access, audit logs, and monthly reporting."
-      ],
-      technologies: [
-        "Next.js",
-        "TypeScript",
-        "Tailwind CSS",
-        "Supabase Auth",
-        "PostgreSQL",
-        "Row Level Security",
-        "Financial Workflows",
-        "Audit Logs"
-      ],
-      role: "Full Stack Product Builder",
-      featured: true,
-      caseStudy: "/work/friends-and-fund.html",
-      link: "https://personal-finance-tau-five.vercel.app/dashboard",
-      logo: "assets/friends-fund-logo.svg",
-      image: "assets/friends-fund-logo.svg"
     }
   ],
 

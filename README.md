@@ -19,8 +19,11 @@ Project links use the `.html` paths so they also work with Python's basic local 
 ```text
 .
 ├── index.html              # Main portfolio
+├── work.html               # Full project archive
 ├── article.html            # Article reader retained for future publishing
 ├── work/
+│   ├── invoxai.html        # InvoxAI case study
+│   ├── ielts-anywhere.html # IELTS Anywhere case study
 │   ├── ryogas.html         # RyoGas case study
 │   └── friends-and-fund.html
 ├── css/

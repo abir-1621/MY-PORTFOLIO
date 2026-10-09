@@ -10,8 +10,10 @@
 
 ## Selected work
 
+- [InvoxAI case study](https://abirkhan.pro.bd/work/invoxai): An invoice pre-check for Hasso Plattner Foundation that brings financial, compliance, vendor, and policy checks together before an invoice reaches SAP.
+- [IELTS Anywhere case study](https://abirkhan.pro.bd/work/ielts-anywhere): A founder-led product that turns scattered IELTS practice into a focused preparation loop.
 - [RyoGas case study](https://abirkhan.pro.bd/work/ryogas): An offline-first fuel station sales and reporting platform built for low-connectivity operations in Bangladesh.
-- [Friends and Fund case study](https://abirkhan.pro.bd/work/friends-and-fund): A role-based savings and deposit platform built with Next.js, TypeScript, Supabase Auth, PostgreSQL, and Row Level Security.
+- [All work](https://abirkhan.pro.bd/work): The full project archive, including shipped products and product explorations.
 
 ## Personal brand system
 

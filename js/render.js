@@ -16,7 +16,7 @@
         if (element) element.innerHTML = html;
     };
 
-    const shippedProjects = data.projects.filter((project) => project.link);
+    const shippedProjects = data.projects.filter((project) => project.featured && project.link);
     setHTML('projects-grid', shippedProjects.map((project, index) => {
         const impact = (project.impact || []).slice(0, 2);
         return `

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" role="img" aria-labelledby="title desc">
+  <title id="title">IELTS Anywhere</title>
+  <desc id="desc">A typographic project mark for IELTS Anywhere.</desc>
+  <rect width="720" height="240" rx="32" fill="#11130F"/>
+  <circle cx="624" cy="54" r="24" fill="#CAFF3E"/>
+  <path d="M56 182h608" stroke="#30342E" stroke-width="2"/>
+  <text x="56" y="112" fill="#FFFFFF" font-family="Manrope, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-3">IELTS</text>
+  <text x="56" y="158" fill="#CAFF3E" font-family="DM Mono, monospace" font-size="28" font-weight="500" letter-spacing="4">ANYWHERE</text>
+</svg>

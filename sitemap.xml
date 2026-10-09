@@ -2,14 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://abirkhan.pro.bd/</loc>
-    <lastmod>2026-09-16</lastmod>
+    <lastmod>2026-10-09</lastmod>
+  </url>
+  <url>
+    <loc>https://abirkhan.pro.bd/work</loc>
+    <lastmod>2026-10-09</lastmod>
+  </url>
+  <url>
+    <loc>https://abirkhan.pro.bd/work/invoxai</loc>
+    <lastmod>2026-10-09</lastmod>
   </url>
   <url>
     <loc>https://abirkhan.pro.bd/work/ryogas</loc>
-    <lastmod>2026-09-16</lastmod>
+    <lastmod>2026-10-09</lastmod>
   </url>
   <url>
-    <loc>https://abirkhan.pro.bd/work/friends-and-fund</loc>
-    <lastmod>2026-09-16</lastmod>
+    <loc>https://abirkhan.pro.bd/work/ielts-anywhere</loc>
+    <lastmod>2026-10-09</lastmod>
   </url>
 </urlset>
