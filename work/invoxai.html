@@ -67,33 +67,32 @@
         ]
     }
     </script>
+    <link rel="stylesheet" href="../css/projects.css">
 </head>
-<body class="case-study-page">
+<body class="case-study-page case-journal">
     <a class="skip-link" href="#case-study-content">Skip to case study</a>
     <header class="case-study-header">
         <nav class="shell article-nav" aria-label="Case study navigation">
-            <a class="wordmark" href="/" aria-label="Md Abir portfolio home"><span>MA</span><i aria-hidden="true"></i></a>
-            <a class="article-back" href="/work.html">All work <span aria-hidden="true">↗</span></a>
+            <a class="wordmark" href="../index.html" aria-label="Md Abir portfolio home"><span>MA</span><i aria-hidden="true"></i></a>
+            <a class="article-back" href="../work.html">All work <span aria-hidden="true">↗</span></a>
         </nav>
     </header>
 
     <main id="case-study-content">
         <article>
             <header class="case-study-hero shell">
-                <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Portfolio</a><span aria-hidden="true">/</span><a href="/work.html">Work</a><span aria-hidden="true">/</span><span aria-current="page">InvoxAI</span></nav>
+                <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Portfolio</a><span aria-hidden="true">/</span><a href="../work.html">Work</a><span aria-hidden="true">/</span><span aria-current="page">InvoxAI</span></nav>
                 <div class="case-study-hero-grid">
                     <div>
                         <p class="section-number">Work project · AI automation</p>
-                        <h1>InvoxAI: review the invoice before it reaches SAP</h1>
-                        <p class="case-study-lede">I worked on InvoxAI at Hasso Plattner Foundation to bring several invoice checks into one pre-check. The product helps people spot an issue while it is still easier to correct, without removing human responsibility for payment approval.</p>
+                        <h1>InvoxAI</h1>
+                        <p class="case-study-lede">Review the invoice before it reaches SAP.</p>
                         <div class="case-study-actions">
-                            <a class="button button-primary" href="https://invoxai.plattner.com/" target="_blank" rel="noopener noreferrer">Open InvoxAI <span aria-hidden="true">↗</span></a>
-                            <a class="text-link" href="mailto:abirkhan88821@gmail.com?subject=InvoxAI%20case%20study">Discuss this work</a>
+                            <a class="button button-primary" href="#walkthrough">Try the walkthrough ↓</a>
+                            <a class="text-link" href="https://invoxai.plattner.com/" target="_blank" rel="noopener noreferrer">Open InvoxAI ↗</a>
                         </div>
                     </div>
-                    <div class="case-study-mark" aria-label="InvoxAI project mark">
-                        <img src="../assets/invoxai-mark.svg" alt="InvoxAI" width="420" height="160">
-                    </div>
+                    <img class="case-art" src="../assets/work/invoxai.webp" width="512" height="368" alt="">
                 </div>
                 <dl class="case-study-facts">
                     <div><dt>Role</dt><dd>AI Automation Engineer</dd></div>
@@ -103,68 +102,90 @@
                 </dl>
             </header>
 
-            <div class="case-study-body shell">
-                <section class="case-study-section" aria-labelledby="invox-context-title">
-                    <p class="section-number">01 / Operating problem</p>
-                    <div>
-                        <h2 id="invox-context-title">An invoice can look complete and still carry several kinds of risk.</h2>
-                        <p>A reviewer needs to check the document itself, the arithmetic, tax treatment, vendor information, sanctions exposure, and internal rules. Those checks often draw on different sources and require different kinds of attention.</p>
-                        <p>If a problem appears only after the invoice enters the accounting process, the correction takes longer and involves more people. InvoxAI moves the review earlier.</p>
+            <div class="shell chapters">
+                <section>
+                    <p class="section-number">01 / The problem</p>
+                    <div class="chapter-pair">
+                        <h2>What can a complete invoice hide?</h2>
+                        <p>A total can be wrong even when every field is filled in. I worked on InvoxAI to bring arithmetic, tax, vendor and policy checks together while reviewers can still request corrections.</p>
                     </div>
+                    <img class="case-art" src="../assets/work/problem.webp" width="1024" height="384" alt="An invoice, a contract and a calculation feed into one checklist.">
                 </section>
-
-                <section class="case-study-section" aria-labelledby="invox-approach-title">
-                    <p class="section-number">02 / Product approach</p>
-                    <div>
-                        <h2 id="invox-approach-title">Bring separate checks into one clear review.</h2>
-                        <p>The user attaches an invoice and may add the related contract to improve matching accuracy. InvoxAI then reviews the material against the checks required for the workflow.</p>
+                <section>
+                    <p class="section-number">02 / Design</p>
+                    <div class="chapter-pair">
+                        <h2>Keep the evidence in sight.</h2>
+                        <p>Where did this finding come from? In this interface concept, a reviewer can follow a finding straight to the amount on the invoice.</p>
+                    </div>
+                    <img class="case-art" src="../assets/work/design.webp" width="1024" height="384" loading="lazy" alt="A two-pane sketch becomes a review screen connecting the flagged line to its check.">
+                    <small>Reconstructed interface concept</small>
+                </section>
+                <section>
+                    <p class="section-number">03 / Workflow</p>
+                    <h2>How the pre-check works.</h2>
+                    <p>Attach an invoice and, if available, its contract. InvoxAI brings the checks together for a reviewer.</p>
+                    <img class="case-art" src="../assets/work/workflow.webp" width="1024" height="384" loading="lazy" alt="Invoice and optional contract, four groups of checks, then human review.">
+                    <details>
+                        <summary>Explore the four checks</summary>
                         <ul class="case-study-list">
                             <li><strong>Document completeness</strong>Check the mandatory invoice fields before the document moves forward.</li>
                             <li><strong>Financial and tax logic</strong>Review GoBD arithmetic, VAT rates, and reverse-charge logic.</li>
                             <li><strong>External risk signals</strong>Screen sanctions lists and review vendor integrity signals.</li>
                             <li><strong>Internal rules</strong>Apply the organization’s policies in the same review rather than as a separate follow-up.</li>
                         </ul>
-                    </div>
+                    </details>
                 </section>
-
-                <section class="case-study-section" aria-labelledby="invox-control-title">
-                    <p class="section-number">03 / Control design</p>
-                    <div>
-                        <h2 id="invox-control-title">Automation supports the decision. It does not make the payment.</h2>
-                        <div class="evidence-grid">
-                            <div><strong>Before SAP</strong><span>issues surface before they enter the accounting workflow</span></div>
-                            <div><strong>One review</strong><span>financial, compliance, vendor, and policy checks appear together</span></div>
-                            <div><strong>Human approval</strong><span>a person remains responsible for every payment decision</span></div>
+                <section id="walkthrough">
+                    <p class="section-number">04 / Walkthrough · Fictional example</p>
+                    <noscript>€800 plus €152 is €952. The invoice shows €972, so a reviewer should check the €20 difference.</noscript>
+                    <div class="invoice-demo" hidden>
+                        <div class="receipt" role="group" aria-label="Select an invoice amount">
+                            <strong>Invoice 042</strong>
+                            <p>2 × €400</p>
+                            <button data-line="subtotal">Subtotal <b>€800</b></button>
+                            <button data-line="vat">VAT (19%) <b>€152</b></button>
+                            <button data-line="total">Total <b>€972</b></button>
                         </div>
-                        <p>InvoxAI does not submit anything to the accounting system. This boundary is deliberate. The product supplies a structured pre-check, and the reviewer keeps control of the decision.</p>
+                        <div>
+                            <small id="step">01 / 03</small>
+                            <h2 tabindex="-1">Can you spot the mismatch?</h2>
+                            <p role="status">Select the amount that looks wrong.</p>
+                            <button class="button">Show hint</button>
+                        </div>
                     </div>
                 </section>
-
-                <section class="case-study-section" aria-labelledby="invox-lesson-title">
-                    <p class="section-number">04 / Engineering lesson</p>
-                    <div>
-                        <h2 id="invox-lesson-title">A useful AI system makes responsibility easier to see.</h2>
-                        <p>For a financial workflow, accuracy is only part of the design. People also need to understand what the system checked, where an issue came from, and which decision still belongs to them.</p>
-                        <p>The product earns trust by making the boundary explicit: machine-supported review first, human approval after.</p>
-                        <div class="tech-list case-tech-list"><span>Invoice Review</span><span>GoBD Arithmetic</span><span>VAT Logic</span><span>Sanctions Screening</span><span>Vendor Signals</span><span>Policy Checks</span><span>Human in the Loop</span></div>
+                <section>
+                    <p class="section-number">05 / Decision</p>
+                    <div class="chapter-pair">
+                        <h2>Where automation stops.</h2>
+                        <p>InvoxAI does not submit anything to SAP. A person reviews the findings and remains responsible for every payment decision.</p>
                     </div>
+                </section>
+                <section>
+                    <p class="section-number">06 / Reflection</p>
+                    <div class="chapter-pair">
+                        <h2>What I learned</h2>
+                        <p>A reviewer needs to see what the system checked, where the issue came from and which decision still belongs to them.</p>
+                    </div>
+                    <a class="text-link" href="mailto:abirkhan88821@gmail.com?subject=InvoxAI%20case%20study">Discuss this work ↗</a>
                 </section>
             </div>
+            <script src="../js/invoice.js"></script>
         </article>
 
         <section class="next-case-study">
             <div class="shell">
                 <p class="section-number light">Next case study</p>
-                <a href="/work/ielts-anywhere.html"><span>IELTS Anywhere</span><strong>A clearer path through IELTS preparation →</strong></a>
+                <a href="../work/ielts-anywhere.html"><span>IELTS Anywhere</span><strong>A clearer path through IELTS preparation →</strong></a>
             </div>
         </section>
     </main>
 
     <footer class="site-footer">
         <div class="shell footer-grid">
-            <a class="wordmark wordmark-light" href="/" aria-label="Portfolio home"><span>MA</span><i aria-hidden="true"></i></a>
+            <a class="wordmark wordmark-light" href="../index.html" aria-label="Portfolio home"><span>MA</span><i aria-hidden="true"></i></a>
             <p>© <span id="current-year">2026</span> Md Abir</p>
-            <a href="/#contact">Contact ↑</a>
+            <a href="../index.html#contact">Contact ↑</a>
         </div>
     </footer>
     <script>document.getElementById('current-year').textContent = String(new Date().getFullYear());</script>

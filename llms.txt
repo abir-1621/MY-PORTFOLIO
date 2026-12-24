@@ -7,9 +7,12 @@
 - [Portfolio](https://abirkhan.pro.bd/): Experience, capabilities, education, selected projects, and contact details.
 - [GitHub](https://github.com/abir-1621): Public code and repositories.
 - [LinkedIn](https://www.linkedin.com/in/i-am-md-abir/): Professional profile and activity.
+- [Blog](https://abirkhan.pro.bd/blog): Articles on engineering, design and research.
 
 ## Selected work
 
+- [Project Vetting](https://abirkhan.pro.bd/work/project-vetting): A grant review workspace that connects suggested answers to their supporting documents.
+- [MED — Microexpressions](https://abirkhan.pro.bd/work/med): A proposed 10 ECTS research project exploring RGB, event and thermal recording of facial movements.
 - [InvoxAI case study](https://abirkhan.pro.bd/work/invoxai): An invoice pre-check for Hasso Plattner Foundation that brings financial, compliance, vendor, and policy checks together before an invoice reaches SAP.
 - [IELTS Anywhere case study](https://abirkhan.pro.bd/work/ielts-anywhere): A founder-led product that turns scattered IELTS practice into a focused preparation loop.
 - [RyoGas case study](https://abirkhan.pro.bd/work/ryogas): An offline-first fuel station sales and reporting platform built for low-connectivity operations in Bangladesh.

@@ -1,16 +1,16 @@
 # Portfolio Project Context
 
-This portfolio is a static single-page site with a separate article reader retained for future publishing. The main site uses custom CSS and vanilla JavaScript, with no runtime Tailwind dependency.
+This portfolio is a static portfolio with a Markdown blog. The main site uses custom CSS and vanilla JavaScript, with no runtime Tailwind dependency.
 
 ## Main Files
 
 - `index.html` contains the complete, crawlable homepage content, navigation, SEO metadata, and structured data.
 - `work/ryogas.html` and `work/friends-and-fund.html` are static, indexable case studies.
 - `css/styles.css` contains the complete design system, responsive layouts, and reduced-motion rules.
-- `js/portfolio-data.js` retains structured profile, project, and article data for the article reader and future tooling.
+- `js/portfolio-data.js` retains structured profile and project data.
 - `js/render.js` is a retained rendering helper and is not loaded by the homepage.
 - `js/main.js` handles the mobile navigation, sticky header state, current year, and scroll reveals.
-- `article.html` reads `js/portfolio-data.js` and displays article content based on `?slug=...`; it remains `noindex` until articles are published as static pages.
+- `article.html` redirects legacy links. Use the README publishing workflow for Markdown drafts, generated blog pages, RSS, share cards and homepage article previews.
 - `assets/` contains local images, profile assets, and project logos.
 - `BRAND_GUIDELINES.md` is the source of truth for personal-brand visuals and copy.
 - `brand-tokens.json` provides the same core system in a machine-readable format.

@@ -1,0 +1,147 @@
+.gallery, .chapters { padding-block: clamp(42px, 6vw, 82px); }
+.gallery-title, .filters, .filters [role=group], .gallery h2 a, .receipt button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+.gallery-title h1, .case-journal .case-study-hero h1 {
+    margin: 0;
+    font-size: clamp(60px, 9vw, 120px);
+    line-height: 1;
+    letter-spacing: -.065em;
+}
+.gallery-title h1::after, .case-journal .case-study-hero h1::after {
+    content: "";
+    display: block;
+    margin-top: 12px;
+    width: 1.1em;
+    height: .09em;
+    background: var(--acid);
+    transform: rotate(-2deg);
+}
+.gallery-title span, .tile-index, .tile-meta, .filters, .chapters small {
+    font: 500 14px/1.5 "DM Mono", monospace;
+}
+.filters { margin: 36px 0; border-bottom: 1px solid var(--line); padding-bottom: 20px; }
+.filters[hidden], .filters select, .clear-filter { display: none; }
+.filters button, .filters select {
+    cursor: pointer;
+    min-height: 44px;
+    font: inherit;
+    border: 0;
+    border-radius: 30px;
+    padding: 8px 18px;
+    background: transparent;
+    color: var(--ink);
+}
+.filters button:hover { background: var(--paper); }
+.filters [aria-pressed=true], .filters [aria-pressed=true]:hover { color: white; background: var(--ink); }
+.gallery-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; align-items: start; }
+.gallery-grid article {
+    position: relative;
+    isolation: isolate;
+    padding: clamp(18px, 2.4vw, 34px);
+    background: var(--paper);
+    border-radius: var(--radius-md);
+}
+.tile-index { position: absolute; }
+.gallery-grid img, .case-art { width: 100%; height: auto; mix-blend-mode: multiply; }
+.gallery-grid img { transition: transform .42s ease; }
+.gallery h2 { overflow-wrap: anywhere; margin: 18px 0 6px; font-size: clamp(24px, 2.65vw, 36px); letter-spacing: -.05em; line-height: 1.15; }
+.gallery h2 span { font-size: 22px; }
+.gallery h2 a::after, .gallery summary::after { position: absolute; inset: 0; content: ""; border-radius: var(--radius-md); }
+.gallery .project-link { position: relative; align-items: center; min-height: 44px; }
+.gallery-grid p { margin: 10px 0; }
+.tile-meta { color: var(--muted); }
+.gallery summary, .chapters summary { cursor: pointer; padding: 12px 0; font-weight: 700; }
+.gallery article:is(:hover, :focus-within) img { transform: translateY(-4px) scale(1.025); }
+.gallery article:is(:hover, :focus-within) h2 { text-decoration: underline 4px var(--acid); text-underline-offset: 4px; }
+
+.case-journal .case-study-hero-grid { grid-template-columns: 1fr 1fr; gap: 36px; }
+.case-journal .case-study-lede { font-size: clamp(22px, 2vw, 30px); line-height: 1.35; }
+.chapters { padding-top: 0; }
+.chapters section { padding-block: clamp(40px, 6vw, 86px); border-bottom: 1px solid var(--line); }
+.chapters h2 { margin: 0; font-size: clamp(36px, 4.5vw, 64px); letter-spacing: -.055em; line-height: 1.06; }
+.chapters p:not(.section-number) { max-width: 62ch; font-size: clamp(17px, 1.65vw, 22px); line-height: 1.65; }
+.chapters .case-art { margin: 24px auto 0; max-width: 1024px; }
+.chapters small { display: block; color: var(--muted); text-align: center; }
+.chapter-pair, .invoice-demo:not([hidden]) { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 7%; }
+.chapter-pair p { margin: 0; }
+.chapters .text-link { margin-top: 24px; }
+.invoice-demo {
+    border-radius: var(--radius-lg);
+    padding: clamp(24px, 5vw, 74px);
+    background: var(--ink);
+    color: white;
+}
+.invoice-demo small { color: var(--acid); text-align: left; margin-bottom: 20px; }
+.invoice-demo h2 { font-size: clamp(32px, 4vw, 54px); }
+.invoice-demo .button { background: var(--acid); color: var(--ink); cursor: pointer; }
+.receipt {
+    position: relative;
+    background: var(--paper-bright);
+    color: var(--ink);
+    border-radius: 6px;
+    padding: clamp(16px, 3vw, 42px);
+    transform: rotate(-3deg);
+    font: 500 clamp(15px, 1.5vw, 22px)/1.6 "DM Mono", monospace;
+}
+.receipt strong { font: 800 1.5em Manrope, sans-serif; letter-spacing: -.05em; }
+.receipt button {
+    background: transparent;
+    border: 0;
+    border-top: 1px solid var(--line);
+    min-height: 48px;
+    width: 100%;
+    padding: 6px;
+    color: var(--ink);
+    opacity: 1;
+}
+.receipt button:enabled { cursor: pointer; }
+.receipt button:enabled:is(:hover, :focus-visible) { outline: 2px dashed var(--ink); }
+.receipt button:disabled:last-child { background: var(--acid); }
+[data-stage="2"] .receipt::after {
+    content: "";
+    position: absolute;
+    top: -12px;
+    right: 12%;
+    width: 28px;
+    height: 56px;
+    background: var(--orange);
+    clip-path: polygon(0 0,100% 0,100% 100%,50% 75%,0 100%);
+}
+@media (max-width: 760px) {
+    .gallery-grid, .chapter-pair, .invoice-demo:not([hidden]), .case-journal .case-study-hero-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 26px;
+    }
+    .filters [role=group] { display: none; }
+    .filters select, .clear-filter { display: block; }
+    .filters select { flex: 1; min-width: 0; border: 1px solid var(--muted); border-radius: var(--radius-sm); }
+    .filters button { padding-inline: 6px; }
+    .filters button:disabled { color: var(--muted); }
+    .case-journal .case-study-actions { gap: 14px; }
+    .case-journal .case-study-facts { grid-template-columns: 1fr 1fr; }
+    .case-journal .case-study-facts div { min-height: auto; padding: 14px; }
+    .gallery-title span, .filters, .tile-meta { font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .gallery article:is(:hover, :focus-within) img { transform: none; }
+}
+.project-note .case-study-hero h1 { font-size: clamp(30px, 5vw, 64px); overflow-wrap: anywhere; }
+.project-note .case-study-hero .text-link { margin-top: 24px; }
+@media (prefers-reduced-motion: no-preference) {
+    @keyframes show-project {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+    .gallery-grid article:not([hidden]) { animation: show-project .28s ease-out; }
+    @supports (animation-timeline: view()) {
+        .chapters .case-art {
+            animation: show-project linear both;
+            animation-timeline: view();
+            animation-range: entry 0% entry 55%;
+        }
+    }
+}

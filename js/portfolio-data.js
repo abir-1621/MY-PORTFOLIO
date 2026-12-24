@@ -101,6 +101,34 @@ window.portfolioData = {
 
   projects: [
     {
+      title: "Project Vetting",
+      category: "AI automation · Grant review",
+      subtitle: "How can a reviewer trace a suggestion back to its source?",
+      description: "A grant review workspace that connects suggested answers to their supporting documents.",
+      technologies: [
+        "Document review",
+        "AI automation",
+        "Interface design"
+      ],
+      featured: true,
+      caseStudy: "/work/project-vetting.html",
+      image: "assets/work/vetting.webp"
+    },
+    {
+      title: "MED — Microexpressions",
+      category: "Research plan · 10 ECTS",
+      subtitle: "How can three sensors capture the same fleeting movement?",
+      description: "A proposed 10 ECTS research project exploring RGB, event and thermal recording of facial movements.",
+      technologies: [
+        "Research design",
+        "Computer vision",
+        "Sensor timing"
+      ],
+      featured: true,
+      caseStudy: "/work/med.html",
+      image: "assets/work/med.webp"
+    },
+    {
       title: "InvoxAI",
       subtitle: "Invoice Checks Before SAP",
       category: "AI Automation",
@@ -124,7 +152,7 @@ window.portfolioData = {
       ],
       role: "AI Automation Engineer",
       organization: "Hasso Plattner Foundation",
-      featured: true,
+      featured: false,
       caseStudy: "/work/invoxai.html",
       link: "https://invoxai.plattner.com/",
       logo: "assets/invoxai-mark.svg",
@@ -153,7 +181,7 @@ window.portfolioData = {
         "Web Product"
       ],
       role: "Founder",
-      featured: true,
+      featured: false,
       caseStudy: "/work/ielts-anywhere.html",
       link: "https://www.ieltsanywhere.com/",
       logo: "assets/ielts-anywhere-mark.svg",
@@ -405,54 +433,6 @@ window.portfolioData = {
       ]
     }
   },
-
-  articles: [
-    {
-      slug: "fuel-station-operations",
-      title: "What I learned building software for fuel station operations",
-      category: "Founder Notes",
-      readTime: "5 min read",
-      status: "Drafting",
-      description:
-        "Lessons from translating a low-connectivity, manual business process into a mobile-first automation product.",
-      topics: ["RyoGas", "Operations", "Mobile UX"],
-      content: [
-        "Building for fuel station operations taught me that software quality is not only about clean screens or clean code. It is about understanding how work actually happens when connectivity is unstable, users are busy, and business owners need reliable numbers at the end of the day.",
-        "RyoGas started from a practical operational problem: sales tracking was too manual, too fragmented, and too dependent on repeated human entry. My role was to translate that business workflow into a mobile-first product that could support daily operations without making the user feel like they were learning a complicated system.",
-        "The most important product lesson was that automation should reduce pressure, not add another layer of complexity. That thinking now influences how I approach data engineering, workflow automation, dashboards, and AI systems for business decision-making."
-      ]
-    },
-    {
-      slug: "business-dashboard-decisions",
-      title: "Designing dashboards that help business owners decide faster",
-      category: "Data & Product",
-      readTime: "6 min read",
-      status: "Planned",
-      description:
-        "How I think about turning business data into clear views for finance, sales, and operational decisions.",
-      topics: ["Data Visualization", "BI", "Decision Support"],
-      content: [
-        "A useful dashboard is not a gallery of charts. It is a decision surface. The first question I ask is not which chart looks good, but what decision the viewer needs to make and what signal will help them make it faster.",
-        "For business and financial data, the strongest dashboards usually connect three layers: current performance, trend direction, and the operational reason behind the change. Tools like Power BI, SQL, Python, and Excel become much more valuable when they are connected to a clear business question.",
-        "My goal is to design dashboards that feel simple for stakeholders while being technically reliable underneath: structured data, clear metrics, responsible aggregation, and visual hierarchy that makes the important signal easy to find."
-      ]
-    },
-    {
-      slug: "ai-automation-roadmap",
-      title: "From mobile apps to AI automation: my current learning roadmap",
-      category: "Learning Log",
-      readTime: "4 min read",
-      status: "Planned",
-      description:
-        "A practical roadmap covering n8n, Zapier, AI engineering, deep learning, and applied data science projects.",
-      topics: ["AI Automation", "n8n", "Deep Learning"],
-      content: [
-        "My current learning direction connects software engineering, data science, and workflow automation. I am focusing on the practical stack that helps businesses move from manual work to intelligent systems: APIs, n8n, Zapier, data pipelines, LLM workflows, and analytics dashboards.",
-        "The automation layer is important because many business problems are not solved by a model alone. They need reliable data movement, notifications, approvals, summaries, and integrations between tools. That is where workflow automation becomes a bridge between AI capability and daily business value.",
-        "On the AI side, I am building depth in deep learning, LLMs, RAG, and applied machine learning, especially where these ideas can support financial analysis, business intelligence, forecasting, and decision support."
-      ]
-    }
-  ],
 
   languages: [
     { language: "Bengali", level: "Native" },

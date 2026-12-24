@@ -5,3 +5,5 @@ desktop.ini
 .env
 .env.*
 .vercel
+node_modules/
+.drafts/

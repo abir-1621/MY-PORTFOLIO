@@ -1,0 +1,80 @@
+.vetting { border-block: 1px solid var(--line); margin-bottom: 56px; }
+.vetting-stage {
+    display: grid;
+    grid-template-columns: 41% 59%;
+    grid-template-areas: "copy art" "steps steps" "caption caption";
+    align-items: center;
+    padding: 18px 0;
+}
+.vetting-copy { grid-area: copy; }
+.vetting-copy h3 {
+    margin: 0;
+    font-size: clamp(36px, 5vw, 66px);
+    line-height: 1.07;
+    letter-spacing: -.06em;
+}
+.vetting-copy p:nth-of-type(2) { margin: 24px 0; max-width: 29ch; font-size: clamp(18px, 2vw, 24px); }
+.vetting-copy a { min-height: 44px; }
+.vetting-art { position: relative; grid-area: art; }
+.vetting-art svg { width: 100%; max-height: 59svh; display: block; }
+.vetting-art small { position: absolute; bottom: 0; right: 0; font: 11px "DM Mono", monospace; color: var(--muted); }
+.vetting-steps:not([hidden]) { display: flex; position: relative; grid-area: steps; margin-top: 20px; border-top: 2px solid var(--line); }
+.vetting-steps::before {
+    content: "";
+    position: absolute;
+    top: -3px;
+    background: var(--ink);
+    height: 4px;
+    width: 100%;
+    transform-origin: left;
+    transform: scaleX(var(--progress));
+}
+.vetting-steps button {
+    background: none;
+    border: 0;
+    min-height: 46px;
+    padding: 0;
+    color: var(--muted);
+    cursor: pointer;
+    font: 500 clamp(11px, 1.2vw, 15px) "DM Mono", monospace;
+    flex: 1;
+}
+.vetting-steps button:first-child { text-align: left; }
+.vetting-steps button:last-child { text-align: right; }
+.vetting-steps button[aria-current], .vetting-steps button:hover {
+    color: var(--ink);
+    text-decoration: underline 4px var(--acid);
+    text-underline-offset: 3px;
+}
+.vetting-caption { grid-area: caption; font-size: 15px; margin: 10px 0; color: var(--ink-soft); }
+.vetting[data-motion]::after { content: ""; display: block; height: 115svh; }
+.vetting[data-motion] .vetting-stage { position: sticky; top: 88px; min-height: calc(100svh - 96px); }
+.vetting[data-motion] .vetting-caption { min-height: 3.2em; }
+.pv-stack { filter: grayscale(var(--sketch, 0)); }
+.pv-pencil, .pv-guides, .pv-hatching { opacity: var(--sketch, 0); }
+.pv-depth { opacity: var(--depth, 1); }
+.pv-middle { transform: translateY(var(--middle, -40px)); }
+.pv-top { transform: translateY(var(--top, -80px)); }
+.pv-tab { fill: var(--tab, var(--acid)); }
+.pv-mark { transform-origin: 17px 0; transform: scaleX(var(--mark, 1)); }
+.pv-line { stroke-dasharray: 1; stroke-dashoffset: var(--gap, 0); }
+.pv-pin, .pv-result { opacity: var(--result, 1); }
+@media (max-width: 760px) {
+    .vetting-stage { grid-template-columns: 100%; grid-template-areas: "copy" "art" "steps" "caption"; }
+    .vetting-copy .section-number { margin-bottom: 10px; }
+    .vetting-copy p:nth-of-type(2) { margin: 10px 0 0; max-width: 42ch; }
+    .vetting-art svg { max-height: 38svh; }
+    .vetting-art small { font-size: 10px; }
+    .vetting-caption { font-size: 14px; }
+}
+.pv-outline { stroke-dasharray: 1; stroke-dashoffset: var(--trace, 0); }
+.med .vetting-copy h3 { font-size: clamp(29px, 4vw, 52px); overflow-wrap: anywhere; }
+.med-rig { filter: grayscale(var(--sketch, 0)); }
+.med-rig [fill]:not([fill^="url"]) { fill-opacity: calc(.15 + .85 * var(--depth, 1)); }
+.med-body { transform: translateY(calc(-1 * var(--lift, 0px))); }
+.med-lens { transform: translate(calc(-1 * var(--lift, 0px)), var(--lift, 0px)); }
+.med-rays { stroke-dasharray: 1; stroke-dashoffset: var(--gap, 0); }
+@media (min-width: 761px) {
+    .med .vetting-stage { grid-template-columns: 59% 41%; grid-template-areas: "art copy" "steps steps" "caption caption"; }
+    .med .vetting-art small { left: 0; right: auto; }
+}
