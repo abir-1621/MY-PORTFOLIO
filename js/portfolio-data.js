@@ -57,7 +57,7 @@ window.portfolioData = {
       role: "Working Student, AI Automation Engineer",
       previousRole: "Working student position",
       location: "",
-      period: "Aug 1 – Present",
+      period: "Aug 2026 – Present",
       description:
         "I develop digital solutions and automation for manual operational processes.",
       highlights: [],

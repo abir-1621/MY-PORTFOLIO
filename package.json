@@ -4,7 +4,7 @@
   "scripts": {
     "blog": "node publishing/blog.mjs",
     "test": "node --test publishing/*.test.mjs tests/*.test.cjs",
-    "build": "node publishing/blog.mjs build"
+    "build": "node publishing/blog.mjs build && node publishing/discoverability.mjs"
   },
   "dependencies": {
     "@fontsource/dm-mono": "^5.3.1",

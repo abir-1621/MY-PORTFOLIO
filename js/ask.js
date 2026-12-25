@@ -6,8 +6,32 @@
  const terms=text=>text.toLowerCase().match(/[\p{L}\p{N}]+/gu)||[];
  const aliases={ai:['automation','invoxai','llm'],ux:['interface','design','mobile'],education:['university','science','student'],research:['med','microexpressions','sensor'],startup:['ryogas','hilinkz','founder'],background:['university','founder','automation'],articles:['article','writing','blog'],skills:['automation','interface','engineering']};
  const corpus=window.portfolioKnowledge||[];
+ const normalize=text=>terms(text).join(' ');
+ const curated=[...root.querySelectorAll('.ask-answer')];
+ const privateTerms=/\b(salary|compensation|visa|sponsorship|authorization|authorisation|notice period|start date|available|availability|relocat\w*|citizenship|phone|age|married)\b/i;
  function answer(question){
  output.replaceChildren();
+ if(privateTerms.test(question)){
+ const p=document.createElement('p'),a=document.createElement('a');
+ p.textContent='I haven’t published a confirmed answer about that here. Please contact me to discuss the details.';
+ a.textContent='Contact me ↗';a.href='index.html#contact';output.append(p,a);return;
+ }
+ const query=normalize(question);
+ const matches=curated.filter(item=>normalize(item.querySelector('summary').textContent)===query ||
+ item.dataset.phrases.split('|').some(phrase=>{
+ const key=normalize(phrase);
+ return query===key || (key.includes(' ') && (' '+query+' ').includes(' '+key+' ')) ||
+ /^(invoxai|ryogas|hilinkz|med|microexpressions|resume|résumé|cv|education)$/.test(key) && terms(question).includes(key);
+ }));
+ if(matches.length){
+ const label=document.createElement('p');label.textContent='From my curated answers:';output.append(label);
+ for(const item of matches.slice(0,2)){
+ const block=document.createElement('blockquote'),heading=document.createElement('strong');
+ heading.textContent=item.querySelector('summary').textContent;
+ block.append(heading,item.querySelector('p').cloneNode(true),item.querySelector('ul').cloneNode(true));output.append(block);
+ }
+ return;
+ }
  const base=terms(question).filter(t=>!stop.has(t));
  if (!base.length && /experience|background|about/i.test(question)) base.push('background');
  const expanded=[...new Set(base.flatMap(t=>[t,...(aliases[t]||[])]))];

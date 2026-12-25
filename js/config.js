@@ -10,7 +10,7 @@ window.SITE_CONFIG = {
     location: 'Erlangen, Germany',
     github: 'https://github.com/abir-1621',
     linkedin: 'https://www.linkedin.com/in/i-am-md-abir/',
-    website: 'https://abirkhan.pro.bd',
+    website: 'https://md-abir.vercel.app',
     avatar: 'https://avatars.githubusercontent.com/u/72245378?v=4',
     tagline: 'Engineering data and AI systems for smarter financial decisions.',
     availability: 'Open to working student and internship roles',

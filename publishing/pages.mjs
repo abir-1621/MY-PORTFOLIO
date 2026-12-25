@@ -1,7 +1,7 @@
 import MarkdownIt from 'markdown-it';
 import { parse } from 'yaml';
 
-export const site = 'https://abirkhan.pro.bd';
+export const site = 'https://md-abir.vercel.app';
 export const escape = s => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;')
     .replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&#39;');
 const markdown = new MarkdownIt({ html: false, typographer: true });

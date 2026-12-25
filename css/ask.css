@@ -10,6 +10,14 @@
 .ask-section blockquote p { max-width: 75ch; }
 .ask-section blockquote a { text-decoration: underline; }
 .ask-section .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.ask-answers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; margin-top: 36px; }
+.ask-answer { border-top: 1px solid var(--line); padding-block: 8px; overflow-wrap: anywhere; }
+.ask-answer summary { cursor: pointer; min-height: 44px; padding: 12px 0; font-weight: 700; }
+.ask-answer p { line-height: 1.7; }
+.ask-answer ul { padding-left: 20px; }
+.ask-answer a { display: inline-block; padding-block: 10px; text-decoration: underline; }
+.ask-section :focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
 @media (max-width: 540px) {
     .ask-section form:not([hidden]) { flex-direction: column; }
+    .ask-answers { grid-template-columns: minmax(0, 1fr); }
 }

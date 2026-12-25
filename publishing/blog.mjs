@@ -2,6 +2,7 @@ import { mkdirSync, readFileSync, readdirSync, writeFileSync, existsSync } from 
 import { blog, article, escape, latest, readPost, site } from './pages.mjs';
 import { buildKnowledge } from './knowledge.mjs';
 import { card } from './card.mjs';
+import { buildAnswers } from './answers.mjs';
 
 const read = file => readFileSync(file, 'utf8');
 const today = new Date().toISOString().slice(0,10);
@@ -64,6 +65,7 @@ async function build(pending) {
     mkdirSync('blog', {recursive:true});
     if (pending) writeFileSync(published, pending);
     for (const [file, value] of output) writeFileSync(file, value);
+    buildAnswers();
     if (existsSync('work') && existsSync('js')) buildKnowledge();
     console.log('Built ' + posts.length + ' articles locally. Deploy separately to make changes live.');
 }

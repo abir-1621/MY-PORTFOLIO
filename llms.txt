@@ -1,28 +1,32 @@
 # Md Abir
 
-> Portfolio of Md Abir, a data and AI engineer and product builder based in Erlangen, Germany. His work covers data engineering, applied AI, LLM applications, workflow automation, financial technology, and software for real operating environments.
+> Portfolio of Md Abir, an AI Automation Engineer, data and AI engineer, and product builder based in Erlangen, Germany. His work covers data engineering, applied AI, LLM applications, workflow automation, financial technology, and software for real operating environments.
 
 ## Profile
 
-- [Portfolio](https://abirkhan.pro.bd/): Experience, capabilities, education, selected projects, and contact details.
+- [Portfolio](https://md-abir.vercel.app/): Experience, capabilities, education, selected projects, and contact details.
 - [GitHub](https://github.com/abir-1621): Public code and repositories.
 - [LinkedIn](https://www.linkedin.com/in/i-am-md-abir/): Professional profile and activity.
-- [Blog](https://abirkhan.pro.bd/blog): Articles on engineering, design and research.
+- [Blog](https://md-abir.vercel.app/blog): Articles on engineering, design and research.
 
 ## Selected work
 
-- [Project Vetting](https://abirkhan.pro.bd/work/project-vetting): A grant review workspace that connects suggested answers to their supporting documents.
-- [MED — Microexpressions](https://abirkhan.pro.bd/work/med): A proposed 10 ECTS research project exploring RGB, event and thermal recording of facial movements.
-- [InvoxAI case study](https://abirkhan.pro.bd/work/invoxai): An invoice pre-check for Hasso Plattner Foundation that brings financial, compliance, vendor, and policy checks together before an invoice reaches SAP.
-- [IELTS Anywhere case study](https://abirkhan.pro.bd/work/ielts-anywhere): A founder-led product that turns scattered IELTS practice into a focused preparation loop.
-- [RyoGas case study](https://abirkhan.pro.bd/work/ryogas): An offline-first fuel station sales and reporting platform built for low-connectivity operations in Bangladesh.
-- [All work](https://abirkhan.pro.bd/work): The full project archive, including shipped products and product explorations.
+- [Project Vetting](https://md-abir.vercel.app/work/project-vetting): A grant review workspace that connects suggested answers to their supporting documents.
+- [MED — Microexpressions](https://md-abir.vercel.app/work/med): A proposed 10 ECTS research project exploring RGB, event and thermal recording of facial movements.
+- [InvoxAI case study](https://md-abir.vercel.app/work/invoxai): An invoice pre-check for Hasso Plattner Foundation that brings financial, compliance, vendor, and policy checks together before an invoice reaches SAP.
+- [IELTS Anywhere case study](https://md-abir.vercel.app/work/ielts-anywhere): A founder-led product that turns scattered IELTS practice into a focused preparation loop.
+- [RyoGas case study](https://md-abir.vercel.app/work/ryogas): An offline-first fuel station sales and reporting platform built for low-connectivity operations in Bangladesh.
+- [All work](https://md-abir.vercel.app/work): The full project archive, including shipped products and product explorations.
 
 ## Personal brand system
 
-- [Brand guidelines](https://abirkhan.pro.bd/BRAND_GUIDELINES.md): Visual identity, social-card templates, imagery, writing style, and quality checks for work representing Md Abir.
-- [Brand tokens](https://abirkhan.pro.bd/brand-tokens.json): Machine-readable colors, typography, shapes, layout, and social canvas sizes.
+- [Brand guidelines](https://md-abir.vercel.app/BRAND_GUIDELINES.md): Visual identity, social-card templates, imagery, writing style, and quality checks for work representing Md Abir.
+- [Brand tokens](https://md-abir.vercel.app/brand-tokens.json): Machine-readable colors, typography, shapes, layout, and social canvas sizes.
 
 ## Contact
 
 - Email: abirkhan88821@gmail.com
+
+## Questions about my work
+
+- [Ask About Me](https://md-abir.vercel.app/#ask-about-me): Curated answers about my experience, projects, education and role interests, with source links. These are authored answers and local search, not a live AI model.

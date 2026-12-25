@@ -1,32 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://abirkhan.pro.bd/</loc>
-    <lastmod>2026-10-09</lastmod>
+    <loc>https://md-abir.vercel.app/</loc>
   </url>
   <url>
-    <loc>https://abirkhan.pro.bd/work</loc>
-    <lastmod>2026-10-09</lastmod>
+    <loc>https://md-abir.vercel.app/work</loc>
   </url>
   <url>
-    <loc>https://abirkhan.pro.bd/work/invoxai</loc>
-    <lastmod>2026-10-09</lastmod>
+    <loc>https://md-abir.vercel.app/work/invoxai</loc>
   </url>
   <url>
-    <loc>https://abirkhan.pro.bd/work/ryogas</loc>
-    <lastmod>2026-10-09</lastmod>
+    <loc>https://md-abir.vercel.app/work/ryogas</loc>
   </url>
   <url>
-    <loc>https://abirkhan.pro.bd/work/ielts-anywhere</loc>
-    <lastmod>2026-10-09</lastmod>
+    <loc>https://md-abir.vercel.app/work/ielts-anywhere</loc>
   </url>
   <url>
-    <loc>https://abirkhan.pro.bd/work/project-vetting</loc>
+    <loc>https://md-abir.vercel.app/work/project-vetting</loc>
   </url>
   <url>
-    <loc>https://abirkhan.pro.bd/work/med</loc>
+    <loc>https://md-abir.vercel.app/work/med</loc>
   </url>
-  <url><loc>https://abirkhan.pro.bd/blog</loc></url>
+  <url><loc>https://md-abir.vercel.app/blog</loc></url>
   <!-- articles -->
   <!-- end articles -->
 </urlset>

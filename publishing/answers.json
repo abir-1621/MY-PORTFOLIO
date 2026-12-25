@@ -1,0 +1,178 @@
+[
+  {
+    "question": "What is your background?",
+    "phrases": [
+      "background",
+      "about you",
+      "about abir",
+      "who are you",
+      "who is abir",
+      "experience",
+      "introduce yourself",
+      "your background",
+      "your experience",
+      "tell me about yourself",
+      "who is md abir",
+      "where are you based"
+    ],
+    "answer": "I am based in Erlangen, Germany, and work as a Working Student, AI Automation Engineer at Hasso Plattner Foundation while pursuing an M.Sc. in Data Science at FAU Erlangen-Nuremberg. My background includes co-founding HiLinkz and building operational software.",
+    "sources": [
+      {
+        "title": "Profile and education",
+        "url": "index.html#profile"
+      },
+      {
+        "title": "Experience",
+        "url": "index.html#experience"
+      }
+    ]
+  },
+  {
+    "question": "What opportunities are you interested in?",
+    "phrases": [
+      "opportunities",
+      "roles",
+      "hiring",
+      "hire you",
+      "hire abir",
+      "looking for",
+      "job interests"
+    ],
+    "answer": "I am interested in working student roles, internships and product collaborations in data engineering, applied AI and financial technology. Please contact me to discuss the role and timing.",
+    "sources": [
+      {
+        "title": "Opportunities and contact",
+        "url": "index.html#contact"
+      }
+    ]
+  },
+  {
+    "question": "Which projects demonstrate AI automation?",
+    "phrases": [
+      "ai automation",
+      "invoxai",
+      "invoice",
+      "project vetting",
+      "grant review"
+    ],
+    "answer": "InvoxAI brings invoice checks together before an invoice reaches SAP. Project Vetting connects suggested grant-review answers to their supporting documents. Their case studies explain the workflows and review decisions; the interactive examples use illustrative content.",
+    "sources": [
+      {
+        "title": "InvoxAI case study",
+        "url": "work/invoxai.html"
+      },
+      {
+        "title": "Project Vetting case study",
+        "url": "work/project-vetting.html"
+      }
+    ]
+  },
+  {
+    "question": "Where can I see your UI/UX work?",
+    "phrases": [
+      "ux",
+      "ui ux",
+      "ux design",
+      "ui design",
+      "interface design",
+      "design experience"
+    ],
+    "answer": "My portfolio includes interface design for operational workflows. RyoGas focuses on mobile workflows and low-connectivity environments, while the InvoxAI walkthrough shows how an invoice reviewer can investigate an error. The work archive also distinguishes UX explorations from product case studies.",
+    "sources": [
+      {
+        "title": "RyoGas case study",
+        "url": "work/ryogas.html"
+      },
+      {
+        "title": "Invoice review walkthrough",
+        "url": "work/invoxai.html"
+      },
+      {
+        "title": "Work archive",
+        "url": "work.html"
+      }
+    ]
+  },
+  {
+    "question": "What is the MED research project?",
+    "phrases": [
+      "med",
+      "research",
+      "microexpressions",
+      "microexpression",
+      "research med"
+    ],
+    "answer": "MED is a proposed 10 ECTS research project exploring RGB, event and thermal recording of facial movements. The case study presents the research plan and recording approach. It does not claim a validated synchronized setup or completed research results.",
+    "sources": [
+      {
+        "title": "MED research plan",
+        "url": "work/med.html"
+      }
+    ]
+  },
+  {
+    "question": "What is your startup experience?",
+    "phrases": [
+      "startup",
+      "startup experience",
+      "ryogas",
+      "hilinkz",
+      "founder",
+      "product experience"
+    ],
+    "answer": "I co-founded HiLinkz and worked on RyoGas, a platform for fuel-station sales tracking and operational reporting in Bangladesh. The case study explains the offline-first approach and the need to keep workflows usable in low-connectivity environments.",
+    "sources": [
+      {
+        "title": "RyoGas case study",
+        "url": "work/ryogas.html"
+      },
+      {
+        "title": "Experience timeline",
+        "url": "index.html#experience"
+      }
+    ]
+  },
+  {
+    "question": "What are you studying?",
+    "phrases": [
+      "education",
+      "studying",
+      "university",
+      "degree",
+      "qualifications"
+    ],
+    "answer": "I am pursuing an M.Sc. in Data Science at FAU Erlangen-Nuremberg. My earlier degree is a B.Sc. in Computer Science from North South University.",
+    "sources": [
+      {
+        "title": "Education and profile",
+        "url": "index.html#profile"
+      }
+    ]
+  },
+  {
+    "question": "How can I contact you or get your résumé?",
+    "phrases": [
+      "contact",
+      "email",
+      "resume",
+      "résumé",
+      "cv",
+      "get in touch"
+    ],
+    "answer": "You can email me at abirkhan88821@gmail.com. My résumé is available as a PDF, and my profile includes links to GitHub and LinkedIn.",
+    "sources": [
+      {
+        "title": "Contact me",
+        "url": "index.html#contact"
+      },
+      {
+        "title": "Download résumé (PDF)",
+        "url": "assets/resume/MD_Abir_Resume.pdf"
+      },
+      {
+        "title": "Professional profiles",
+        "url": "index.html#profile"
+      }
+    ]
+  }
+]

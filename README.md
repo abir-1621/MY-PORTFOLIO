@@ -107,3 +107,21 @@ The current interface searches published source passages locally and links each 
 Run `node publishing/knowledge.mjs` after editing portfolio or project content. Blog builds and publication also regenerate `js/knowledge.js`. Only the homepage experience/profile sections, indexable project pages and articles with a published Markdown snapshot enter this index. Drafts are excluded.
 
 AI-generated answers are deferred to future scope. Source search remains available without an API account. A future integration will need a server endpoint, provider configuration, usage controls and source validation.
+# Discoverability and curated answers
+
+The primary public URL is `https://md-abir.vercel.app`. Keep canonical tags,
+structured data, `robots.txt`, the sitemap, feed and `publishing/pages.mjs`
+aligned when changing domains. `npm test` checks the indexable pages.
+
+Edit `publishing/answers.json` to maintain the sourced answers in Ask About Me,
+then run `npm run build`. The answers render as ordinary HTML and remain readable
+without JavaScript. The browser matches supported questions to these answers,
+then falls back to searching public portfolio excerpts. It does not call an LLM,
+send questions to a server, or answer unpublished availability, salary or visa questions.
+
+`npm run build` also generates five 1200 × 630 social cards and their metadata
+using `publishing/discoverability.mjs`. Build locally and commit the generated
+HTML, JavaScript and images; Vercel serves the static output without building it.
+
+See [DISCOVERABILITY_AUDIT.md](DISCOVERABILITY_AUDIT.md) for completed fixes and
+the remaining domain, indexing and recruiter-readiness checks.

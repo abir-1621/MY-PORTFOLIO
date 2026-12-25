@@ -55,11 +55,18 @@ console.log('PASS page links, metadata, filters, invoice walkthrough, two story 
  for(const [question,expected] of [
   ['Research MED','MED'],['AI automation','InvoxAI'],
   ['Startup experience','RyoGas'],['zzzzzzunlisted','couldn’t']
+  ,['What opportunities are you interested in?','working student roles']
+  ,['What is your education?','North South University']
+  ,['What salary do you want for AI automation?','haven’t published']
+  ,['Do you need visa sponsorship for research?','haven’t published']
+  ,['<img src=x onerror=alert(1)>','couldn’t']
  ]){
   $('#ask-question').value=question;
   $('#ask-about-me form').dispatchEvent(new w.Event('submit',{cancelable:true}));
   assert($('#ask-about-me [role=status]').textContent.includes(expected));
  }
  assert(!fs.readFileSync('js/knowledge.js','utf8').includes('What I learned building software for fuel station operations'));
+ assert.equal($('#ask-about-me [role=status] img'),null);
+ assert.equal(w.document.querySelectorAll('.ask-answer').length,8);
  console.log('PASS source search and draft exclusion');
 }
